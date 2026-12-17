@@ -1,10 +1,10 @@
 {
-  "version": "v2026.12.16",
-  "htmlUrl": "https://github.com/OpenBMB/PilotDeck/releases/tag/v2026.12.16",
-  "generatedAt": "2026-12-17T00:25:33.509Z",
+  "version": "v2026.12.17",
+  "htmlUrl": "https://github.com/OpenBMB/PilotDeck/releases/tag/v2026.12.17",
+  "generatedAt": "2026-12-17T22:19:37.543Z",
   "downloads": {
-    "mac": "https://github.com/OpenBMB/PilotDeck/releases/download/v2026.12.16/PilotDeck-2026.1216.0-mac-arm64.dmg",
-    "windows": "https://github.com/OpenBMB/PilotDeck/releases/download/v2026.12.16/PilotDeck-2026.1216.0-win-x64-setup.exe",
+    "mac": "https://github.com/OpenBMB/PilotDeck/releases/download/v2026.12.17/PilotDeck-2026.1217.0-mac-arm64.dmg",
+    "windows": "https://github.com/OpenBMB/PilotDeck/releases/download/v2026.12.17/PilotDeck-2026.1217.0-win-x64-setup.exe",
     "windowsArm64": null
   }
 }
